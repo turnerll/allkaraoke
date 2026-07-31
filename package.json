@@ -151,7 +151,7 @@
     "peer": "^1.0.2",
     "playwright": "^1.53.1",
     "playwright-core": "^1.53.1",
-    "postcss": "^8.4.47",
+    "postcss": "^8.5.18",
     "prettier": "^3.2.5",
     "prettier-plugin-organize-imports": "^3.2.4",
     "prettier-plugin-tailwindcss": "^0.6.11",
