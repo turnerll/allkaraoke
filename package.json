@@ -168,7 +168,7 @@
     "utility-types": "^3.11.0",
     "vite": "npm:rolldown-vite@latest",
     "vite-tsconfig-paths": "^5.1.4",
-    "vitest": "^3.2.4",
+    "vitest": "^4.1.11",
     "wrangler": "^3.106.0"
   },
   "homepage": "./",
